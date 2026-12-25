@@ -8,7 +8,8 @@ Computer Science master's student in Berlin (graduating summer 2027) and full-st
 
 ### [wg-kasse](https://github.com/RohanSAnkad/wg-kasse): shared expenses and chores for flatshares
 Split bills equally, by shares or by exact amounts, see the fewest transfers to settle up, and rotate chores weekly. Updates appear live on every flatmate's phone, and expenses added offline sync later without duplicates. English and German.
-**TypeScript · React 19 · Fastify · PostgreSQL · Drizzle · WebSockets · PWA · Playwright** · 80 tests, end-to-end tests on desktop and phone in CI
+**TypeScript · React 19 · Fastify · PostgreSQL · Drizzle · WebSockets · PWA · Playwright** · 80+ tests, end-to-end tests on desktop and phone in CI
+[Live demo](https://wg-kasse.onrender.com)
 
 ### [Ankommen](https://github.com/RohanSAnkad/ankommen): your start in Berlin, step by step
 A web app that turns a short profile into a personal roadmap through Berlin bureaucracy (Anmeldung, tax ID, health insurance, residence permit), ordered by dependencies, with deadlines, document checklists and a calendar export.
