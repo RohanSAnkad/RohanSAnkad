@@ -6,6 +6,10 @@ Computer Science master's student in Berlin (graduating summer 2027) and full-st
 
 ## Featured projects
 
+### [wg-kasse](https://github.com/RohanSAnkad/wg-kasse): shared expenses and chores for flatshares
+Split bills equally, by shares or by exact amounts, see the fewest transfers to settle up, and rotate chores weekly. Updates appear live on every flatmate's phone, and expenses added offline sync later without duplicates. English and German.
+**TypeScript · React 19 · Fastify · PostgreSQL · Drizzle · WebSockets · PWA · Playwright** · 80 tests, end-to-end tests on desktop and phone in CI
+
 ### [Ankommen](https://github.com/RohanSAnkad/ankommen): your start in Berlin, step by step
 A web app that turns a short profile into a personal roadmap through Berlin bureaucracy (Anmeldung, tax ID, health insurance, residence permit), ordered by dependencies, with deadlines, document checklists and a calendar export.
 **Django 5.2 · PostgreSQL 17 · HTMX · Docker Compose · Caddy · Azure · GitHub Actions** · 43 tests, full-stack smoke test in CI
@@ -23,7 +27,3 @@ One `docker compose up` builds a full batch architecture: about 2 million smart-
 - **Frontend:** React, TypeScript, JavaScript, HTMX, Bootstrap
 - **Data:** Airflow, Spark, HDFS, Snowflake
 - **Infra:** Docker, GitHub Actions, Azure, AWS
-
-## Currently building
-
-[wg-kasse](https://github.com/RohanSAnkad/wg-kasse): a real-time, offline-first app for flatshares (WGs) to split expenses and rotate chores, in English and German (React, TypeScript, Fastify, PostgreSQL).
