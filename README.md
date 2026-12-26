@@ -13,8 +13,8 @@ Split bills equally, by shares or by exact amounts, see the fewest transfers to 
 
 ### [Ankommen](https://github.com/RohanSAnkad/ankommen): your start in Berlin, step by step
 A web app that turns a short profile into a personal roadmap through Berlin bureaucracy (Anmeldung, tax ID, health insurance, residence permit), ordered by dependencies, with deadlines, document checklists and a calendar export.
-**Django 5.2 · PostgreSQL 17 · HTMX · Docker Compose · Caddy · Azure · GitHub Actions** · 43 tests, full-stack smoke test in CI
-[Live demo](https://ankommen-rohan.spaincentral.cloudapp.azure.com)
+**Django 5.2 · PostgreSQL 17 · HTMX · Docker Compose · Caddy · Render · Neon · GitHub Actions** · 47 tests, full-stack smoke test in CI
+[Live demo](https://ankommen.onrender.com)
 
 <!-- TODO: screenshot or GIF, e.g. ![Ankommen roadmap](https://raw.githubusercontent.com/RohanSAnkad/ankommen/main/docs/img/roadmap.gif) -->
 
